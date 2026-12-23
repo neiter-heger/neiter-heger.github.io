@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跳跳羊@tiaotiaosheep_跳跳羊品牌官网_城市轻户外生活方式</title>
+<meta name="description" content="跳跳羊@tiaotiaosheep 官方品牌站：专注城市轻户外服饰与配件，提供跳跳羊羊毛保暖系列、通勤徒步装备与会员社群资讯。">
+<meta name="keywords" content="跳跳羊,tiaotiaosheep,跳跳羊品牌,轻户外服饰,羊毛保暖,城市户外装备">
+<meta name="author" content="跳跳羊@tiaotiaosheep">
+<meta name="theme-color" content="#1f4d3a">
+<meta property="og:title" content="跳跳羊@tiaotiaosheep 品牌官网">
+<meta property="og:description" content="跳跳羊城市轻户外服饰，温暖通勤与周末山野之间。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.tiaotiaosheep.com/">
+<style>
+:root{
+  --brand:#1f4d3a;
+  --brand-2:#2f7a5c;
+  --brand-soft:#e6f0ea;
+  --accent:#d9822b;
+  --accent-soft:#fbeedd;
+  --ink:#1b2622;
+  --ink-2:#4a5a54;
+  --line:#d4ddd8;
+  --bg:#f6f8f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,77,58,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:4.2rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.3px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,77,58,.28);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand);font-size:.95rem;
+}
+.primary-nav ul{
+  display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.primary-nav a{
+  display:block;padding:.5rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{
+  background:var(--brand-soft);color:var(--brand);text-decoration:none;
+}
+.primary-nav a.active{background:var(--brand);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 82% 6%,rgba(217,130,43,.16),transparent 62%),
+    linear-gradient(160deg,#eef4f0 0%,#f7faf8 52%,#e9f1ec 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.2rem;align-items:center;padding:3.4rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);background:#fff;border:1px solid #cfe0d7;
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{
+  font-size:1.04rem;color:var(--ink-2);margin:0 0 1.6rem;max-width:34em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:.22s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,77,58,.22)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.2rem;border-top:1px dashed #c9d8d0}
+.hero-stats div{min-width:6.2rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.84rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:20px;box-shadow:0 18px 46px rgba(31,77,58,.20);
+  aspect-ratio:4/3;object-fit:cover;background:#dde8e2;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;
+  background:#fff;border-radius:12px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge i{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:block}
+
+/* ===== Section base ===== */
+.section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:1.9rem}
+.section-head h2{
+  font-size:clamp(1.42rem,2.6vw,2rem);margin:0 0 .6rem;letter-spacing:.4px;
+}
+.section-head h2 span{color:var(--brand-2)}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+
+/* ===== About split ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-text p{color:var(--ink-2);margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.1rem 0 0}
+.chips li{
+  background:var(--brand-soft);color:var(--brand);font-size:.83rem;font-weight:700;
+  padding:.32rem .78rem;border-radius:999px;border:1px solid #cfe0d7;
+}
+
+/* ===== Filter / Products ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.5rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 15rem;min-width:0;padding:.62rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,122,92,.14)}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid-cards{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1.2rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4c9}
+.card img{aspect-ratio:16/11;object-fit:cover;background:#e6efeb}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.03rem;letter-spacing:.2px}
+.card p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.price{font-weight:800;color:var(--brand);font-size:1rem}
+.badge-tag{
+  font-size:.74rem;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);padding:.2rem .6rem;border-radius:999px;
+}
+.card-actions{display:flex;gap:.5rem;margin-top:.35rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.42rem .4rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fdeaea;border-color:#e8b4b4;color:#c0392b}
+.mini-btn.saved{background:var(--brand-soft);border-color:#bcd4c9;color:var(--brand)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;font-size:.92rem;
+}
+
+/* ===== Story timeline ===== */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:.22s;
+}
+.timeline li:hover{border-color:#bcd4c9;box-shadow:var(--shadow)}
+.timeline .year{font-weight:800;color:var(--brand-2);font-size:1.02rem}
+.timeline h3{margin:0 0 .25rem;font-size:.99rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== News / articles ===== */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.2rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;transition:.22s;
+}
+.news-item:hover{border-color:#bcd4c9;box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-item time{font-size:.8rem;color:var(--ink-2);letter-spacing:.4px}
+.news-item h3{margin:0;font-size:1rem}
+.news-item p{margin:0;font-size:.89rem;color:var(--ink-2);flex:1}
+.link-btn{
+  align-self:flex-start;font-size:.85rem;font-weight:700;color:var(--brand-2);
+  border-bottom:1px dashed currentColor;background:none;border-top:0;border-left:0;border-right:0;padding:0;
+}
+.link-btn:hover{color:var(--accent)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.05rem;
+  transition:.2s;
+}
+details[open]{border-color:#bcd4c9;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;font-size:.96rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"＋";color:var(--brand-2);font-weight:800;font-size:1.05rem;
+  transition:transform .2s;
+}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 .9rem;color:var(--ink-2);font-size:.91rem}
+
+/* ===== Community CTA ===== */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,#17392b 60%,#295f47 100%);
+  color:#eaf3ee;border-radius:20px;padding:2.4rem 1.8rem;
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(23,57,43,.28);
+}
+.cta-band h2{margin:0 0 .7rem;color:#fff;font-size:clamp(1.3rem,2.6vw,1.85rem)}
+.cta-band p{margin:0 0 1.3rem;color:#cde0d6;font-size:.95rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand)}
+.cta-band .btn-primary:hover{background:var(--accent);color:#fff}
+.cta-band .btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14)}
+.cta-side{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:1.1rem 1.2rem;
+}
+.cta-side ul{margin:0;padding-left:1.05rem;font-size:.88rem;color:#d7e8df;display:grid;gap:.35rem}
+
+/* ===== Footer ===== */
+.site-footer{
+  background:#14302a;color:#b9cdc4;margin-top:3.4rem;padding:2.6rem 0 1.4rem;font-size:.9rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer a{color:#b9cdc4}
+.site-footer a:hover{color:#fff}
+.footer-about p{margin:0 0 .8rem;line-height:1.8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;
+}
+
+/* ===== Utilities: toast, backtotop, modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:.28s ease;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;
+  border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:1rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;
+  transition:.25s;z-index:100;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,48,42,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:30rem;width:100%;
+  padding:1.5rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{margin:0 0 1.1rem;color:var(--ink-2);font-size:.92rem}
+.modal-close{float:right;border:none;background:transparent;font-size:1.3rem;color:var(--ink-2);line-height:1}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.8rem}
+  .hero-visual{order:-1}
+  .cy-cta{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr;gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+}
+@media (max-width:768px){
+  .site-header .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(31,77,58,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .primary-nav.open{max-height:24rem}
+  .primary-nav ul{flex-direction:column;padding:.6rem 1rem 1rem}
+  .primary-nav a{padding:.7rem .8rem;border-radius:10px}
+  .section{padding:2.6rem 0}
+  .timeline li{grid-template-columns:1fr;gap:.35rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.3rem}
+  .cta-band{padding:1.8rem 1.2rem}
+  .grid-cards{grid-template-columns:repeat(auto-fill,minmax(13.5rem,1fr))}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .grid-cards{grid-template-columns:1fr}
+  .hero-badge{left:.4rem;bottom:.8rem;font-size:.78rem}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="跳跳羊@tiaotiaosheep 首页">
+      <span class="logo-mark" aria-hidden="true">羊</span>
+      <span>跳跳羊@tiaotiaosheep</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">品牌故事</a></li>
+        <li><a href="#series" class="nav-link">系列产品</a></li>
+        <li><a href="#journey" class="nav-link">成长足迹</a></li>
+        <li><a href="#journal" class="nav-link">山野手记</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#community" class="nav-link">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">城市轻户外 · 羊毛保暖生活</span>
+        <h1 id="heroTitle">跳跳羊<em>@tiaotiaosheep</em>，把山野的暖意带回城市的每个早晨</h1>
+        <p class="lead">
+          跳跳羊@tiaotiaosheep 是一个专注城市轻户外的服饰与配件品牌。我们相信通勤与周末山野之间不该有割裂的穿着体验：一件能扛住清晨冷风、又能自然走进写字楼的外套，才是当代人的日常刚需。从羊毛针织到防水软壳，跳跳羊把轻量、耐穿、可修复放在同等重要的位置。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览跳跳羊系列</a>
+          <a class="btn btn-ghost" href="#about">了解品牌由来</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2019</strong><span>品牌成立年份</span></div>
+          <div><strong>42</strong><span>款在售单品</span></div>
+          <div><strong>18</strong><span>城市线下体验点</span></div>
+          <div><strong>2.6万+</strong><span>跳跳羊社群成员</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/tiaotiaosheep-hero/960/720" width="960" height="720"
+             alt="跳跳羊@tiaotiaosheep 模特身穿羊毛保暖外套行走在城市与山野交界的清晨步道">
+        <div class="hero-badge"><i aria-hidden="true"></i>2026 冬季羊毛系列已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Brand Story</span>
+        <h2 id="aboutTitle">跳跳羊是谁：<span>一只怕冷、也怕闷的羊</span></h2>
+        <p>跳跳羊@tiaotiaosheep 的命名来自创始团队的一次冬夜徒步。一路蹦跳取暖的三只羊，成了品牌最初的意象——保暖但行动自如。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            2019 年冬天，跳跳羊@tiaotiaosheep 在一间只有两台缝纫机的工作室里开始试制第一批羊毛打底衫。我们不追求堆积参数，而是把时间花在反复打磨三件事上：领口是否磨脖子、袖口在抬手时会不会上移、洗过二十次之后是否依然挺括。
+          </p>
+          <p>
+            跳跳羊的产品线围绕「城市轻户外」展开：工作日的地铁与办公室、周末的郊野步道、短途的雨雪天气，都在设计考虑之内。面料优先选用可追溯的美利奴羊毛与再生尼龙混纺，辅料采用无镀层金属拉链与可拆换的魔术贴，减少废弃。
+          </p>
+          <p>
+            我们同时运营「跳跳羊修补站」：买了跳跳羊羊毛系列的任何一件单品，都可以寄回免费修补一次袖口、下摆或拉链。品牌希望衣服被穿旧，而不是被换掉。
+          </p>
+          <ul class="chips">
+            <li>美利奴羊毛</li>
+            <li>再生尼龙混纺</li>
+            <li>轻量压缩收纳</li>
+            <li>免费修补一次</li>
+            <li>18 城体验点</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://picsum.photos/seed/tiaotiaosheep-studio/900/700" width="900" height="700" loading="lazy"
+               alt="跳跳羊@tiaotiaosheep 工作室内的羊毛面料样册与缝纫机，记录款式打版过程">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="series" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Collections</span>
+        <h2 id="seriesTitle">跳跳羊<span>系列产品一览</span></h2>
+        <p>输入关键词可实时筛选跳跳羊的在售单品，或点击标签按场景与材质浏览。所有单品均支持收藏与点赞，方便你回来比对。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索：羊毛、软壳、背包、手套…" aria-label="搜索跳跳羊产品">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="保暖">羊毛保暖</button>
+        <button class="tag-btn" data-tag="防雨">防雨</button>
+        <button class="tag-btn" data-tag="通勤">通勤</button>
+        <button class="tag-btn" data-tag="配件">配件</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tags="保暖 通勤">
+          <img src="https://picsum.photos/seed/sheep-01/640/440" width="640" height="440" loading="lazy"
+               alt="跳跳羊羊毛高领打底衫，灰绿色系，适合通勤内搭的保暖单品">
+          <div class="card-body">
+            <div class="card-meta"><h3>跳跳羊羊毛高领打底衫</h3><span class="badge-tag">保暖</span></div>
+            <p>17.5 微米美利奴羊毛，单件仅 210 克，领口无接缝压胶，贴身穿不刺痒。</p>
+            <div class="card-meta"><span class="price">¥ 329</span><span>通勤首选</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="128">♡ 128</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="防雨 通勤">
+          <img src="https://picsum.photos/seed/sheep-02/640/440" width="640" height="440" loading="lazy"
+               alt="跳跳羊轻量防雨软壳外套，深青绿色，可压缩进随衣收纳袋">
+          <div class="card-body">
+            <div class="card-meta"><h3>轻量防雨软壳外套</h3><span class="badge-tag">防雨</span></div>
+            <p>三层复合面料，防水 8000mm 透湿 6000g，可折叠进自带收纳袋，背包侧袋可放。</p>
+            <div class="card-meta"><span class="price">¥ 699</span><span>雨天通勤</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="96">♡ 96</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="配件 保暖">
+          <img src="https://picsum.photos/seed/sheep-03/640/440" width="640" height="440" loading="lazy"
+               alt="跳跳羊美利奴羊毛针织手套，插手口袋也可收纳，适合徒步时佩戴">
+          <div class="card-body">
+            <div class="card-meta"><h3>美利奴羊毛针织手套</h3><span class="badge-tag">保暖</span></div>
+            <p>指尖支持触屏操作，腕口加长覆盖衣袖缝隙，湿冷天气也保持柔软手感。</p>
+            <div class="card-meta"><span class="price">¥ 129</span><span>小件必备</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="74">♡ 74</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="配件 通勤">
+          <img src="https://picsum.photos/seed/sheep-04/640/440" width="640" height="440" loading="lazy"
+               alt="跳跳羊城市一日背包，18 升容量，可放 14 寸笔记本与换洗羊毛衫">
+          <div class="card-body">
+            <div class="card-meta"><h3>城市一日背包 18L</h3><span class="badge-tag">配件</span></div>
+            <p>再生尼龙外立面，独立电脑仓与湿物分隔袋，肩带加宽减压，背包自重 620 克。</p>
+            <div class="card-meta"><span class="price">¥ 459</span><span>上班到登山</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="152">♡ 152</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="保暖 防雨">
+          <img src="https://picsum.photos/seed/sheep-05/640/440" width="640" height="440" loading="lazy"
+               alt="跳跳羊羊毛混纺连帽卫衣，适合周末城郊步道的秋冬中层搭配">
+          <div class="card-body">
+            <div class="card-meta"><h3>羊毛混纺连帽卫衣</h3><span class="badge-tag">保暖</span></div>
+            <p>45% 羊毛混纺，抓绒内里，帽檐可外翻挡雨；袖口罗纹收紧，下摆可抽绳调节。</p>
+            <div class="card-meta"><span class="price">¥ 529</span><span>周末中层</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="118">♡ 118</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="配件 防雨">
+          <img src="https://picsum.photos/seed/sheep-06/640/440" width="640" height="440" loading="lazy"
+               alt="跳跳羊防水折叠帽子，可压平塞进外套内袋，适合突发降雨时的轻便遮雨">
+          <div class="card-body">
+            <div class="card-meta"><h3>防水折叠渔夫帽</h3><span class="badge-tag">防雨</span></div>
+            <p>可压平收纳，帽围内侧设调节带；表面防泼水处理，小雨天气通勤够用。</p>
+            <div class="card-meta"><span class="price">¥ 169</span><span>随身折叠</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="63">♡ 63</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="journey" aria-labelledby="journeyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="journeyTitle">跳跳羊的<span>成长足迹</span></h2>
+        <p>从两台缝纫机到 18 个城市体验点，我们始终把「可修复、可旧穿」写进产品标准。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="year">2019</span>
+          <div>
+            <h3>第一批羊毛打底衫诞生</h3>
+            <p>在宁波的样衣工作室完成 7 版领口打样，最终选择无接缝压胶结构，解决羊毛贴身穿着的刺痒问题。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2021</span>
+          <div>
+            <h3>推出轻量防雨软壳</h3>
+            <p>跳跳羊首款软壳外套上市，发布前经历 200 小时淋雨测试与 40 次压缩收纳循环，验证防水膜与压胶条耐用性。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2023</span>
+          <div>
+            <h3>跳跳羊修补站启动</h3>
+            <p>会员可免费寄回修补袖口、下摆与拉链，全年累计修补 4300 余件，延长衣物使用周期。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <div>
+            <h3>18 城体验点与社群开放</h3>
+            <p>线下体验点覆盖主要城市的骑行与步道入口，提供面料触摸、尺码试穿与旧衣修补登记服务。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2 id="journalTitle">山野手记：<span>跳跳羊的穿搭与保养笔记</span></h2>
+        <p>来自跳跳羊团队的实测记录与用户投稿整理，讲清楚面料、搭配与洗护那些容易被忽略的细节。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>羊毛衫怎么洗才不变形？</h3>
+          <p>水温 30℃ 以下、中性洗涤剂、平铺阴干是三条底线。跳跳羊羊毛系列建议每穿 3 次洗涤一次，过度水洗反而容易起球。</p>
+          <button class="link-btn" data-toast="已复制文章链接：羊毛衫怎么洗才不变形">复制链接</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-04">2026 年 11 月 4 日</time>
+          <h3>通勤＋周末，一件软壳如何跨场景</h3>
+          <p>内搭羊毛高领、外穿软壳外套，形成可增减的三层结构。地铁里可脱至中层，出站遇雨再把软壳套上。</p>
+          <button class="link-btn" data-toast="已复制文章链接：一件软壳如何跨场景">复制链接</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-21">2026 年 10 月 21 日</time>
+          <h3>修补站实录：一条拉链的第二次生命</h3>
+          <p>收到第 4300 件待修衣物时，我们发现最常见的问题是拉链头松动与袖口磨损，两者都能通过更换配件复原。</p>
+          <button class="link-btn" data-toast="已复制文章链接：修补站实录">复制链接</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-06">2026 年 10 月 6 日</time>
+          <h3>徒步时的包包怎么选？</h3>
+          <p>城市一日背包的 18 升容量足够装下轻薄羽绒、水壶与换洗内搭；若单日山路超过 15 公里，建议加配腰带分散重量。</p>
+          <button class="link-btn" data-toast="已复制文章链接：徒步时的包包怎么选">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于<span>跳跳羊@tiaotiaosheep</span>的常见问题</h2>
+        <p>点击问题展开答案，若仍有疑问可通过会员社群联系跳跳羊客服。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>跳跳羊羊毛系列会刺痒吗？</summary>
+          <p>不会。跳跳羊选用 17.5 微米级美利奴羊毛，并采用无接缝压胶领口与平缝工艺，贴身穿着的摩擦感明显降低。若你对任何羊毛纤维敏感，建议先在内侧手腕处试穿十分钟。</p>
+        </details>
+        <details>
+          <summary>跳跳羊软壳外套能当雨衣用吗？</summary>
+          <p>轻量防雨软壳具备防泼水与防中雨能力，适合日常通勤与短时降雨。但它的定位是软壳而非专业雨衣，长时间暴雨环境建议搭配跳跳羊防雨外罩。</p>
+        </details>
+        <details>
+          <summary>修补站如何寄回衣物？</summary>
+          <p>在会员页面提交订单号后获取修补地址，把需要处理的衣物寄回即可。袖口、下摆与拉链的首次修补免费，通常 7 至 10 个工作日寄回。</p>
+        </details>
+        <details>
+          <summary>线下体验点可以试穿吗？</summary>
+          <p>可以。18 个城市的跳跳羊体验点均提供全套尺码试穿与面料触摸，部分点位支持当日取货。体验点同时接受旧衣修补登记。</p>
+        </details>
+        <details>
+          <summary>跳跳羊尺码偏大还是偏小？</summary>
+          <p>羊毛打底衫为修身版型，建议按日常尺码选择；软壳外套预留了中层空间，追求叠穿可加大一码。具体请参考每款商品的实测数据表。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="cta-band cy-cta">
+        <div>
+          <h2 id="communityTitle">加入跳跳羊社群，一起把周末留给山野</h2>
+          <p>跳跳羊会员可优先试穿新品、参加每月的城郊轻徒步活动，并享受修补站绿色通道。我们不发送促销轰炸，只分享面料故事与路线建议。</p>
+          <div class="hero-actions" style="margin-bottom:0">
+            <button class="btn btn-primary" id="joinBtn">成为跳跳羊会员</button>
+            <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <h3 style="margin:.2rem 0 .7rem;color:#fff;font-size:.96rem">会员权益</h3>
+          <ul>
+            <li>新品抢先试穿与优先补货通知</li>
+            <li>每月一场城郊轻徒步活动名额</li>
+            <li>衣服修补绿色通道，免排队</li>
+            <li>羊毛系列洗护手册电子版</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>跳跳羊@tiaotiaosheep</h3>
+        <p>城市轻户外服饰与配件品牌，专注羊毛保暖、防雨软壳与可修复设计，让通勤与周末山野共享同一套穿着逻辑。</p>
+      </div>
+      <div>
+        <h3>产品系列</h3>
+        <ul>
+          <li><a href="#series">羊毛保暖系列</a></li>
+          <li><a href="#series">防雨软壳外套</a></li>
+          <li><a href="#series">城市一日背包</a></li>
+          <li><a href="#series">针织手套与帽饰</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于品牌</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#journey">成长足迹</a></li>
+          <li><a href="#journal">山野手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与社群</h3>
+        <ul>
+          <li><a href="#community">会员社群</a></li>
+          <li><a href="#community">修补站登记</a></li>
+          <li><a href="#series">18 城体验点</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 跳跳羊@tiaotiaosheep 版权所有</span>
+      <span>城市轻户外 · 羊毛保暖 · 可修复设计</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">成为跳跳羊会员</h3>
+    <p id="modalBody">填写邮箱即可加入跳跳羊社群，获取新品试穿与城郊轻徒步活动通知。我们承诺不向第三方共享你的信息。</p>
+    <button class="btn btn-primary" id="modalConfirm" style="width:100%;justify-content:center">已了解，开始逛逛</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "跳跳羊@tiaotiaosheep",
+  "alternateName": "跳跳羊",
+  "url": "https://www.tiaotiaosheep.com/",
+  "description": "跳跳羊@tiaotiaosheep 是专注城市轻户外的服饰与配件品牌，主营羊毛保暖系列、防雨软壳与通勤配件。",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "slogan": "把山野的暖意带回城市的每个早晨"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "跳跳羊@tiaotiaosheep 品牌官网",
+  "url": "https://www.tiaotiaosheep.com/",
+  "inLanguage": "zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  if(navToggle && primaryNav){
+    navToggle.addEventListener('click', function(){
+      var open = primaryNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+    });
+    primaryNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  }
+
+  /* 2. 导航当前区块高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 3. 产品搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentTag === 'all') || tags.indexOf(currentTag) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var tip = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!tip){
+        tip = document.createElement('p');
+        tip.id = 'emptyTip';
+        tip.className = 'empty-tip';
+        tip.textContent = '没有找到匹配的跳跳羊单品，试试更换关键词或切换标签。';
+        document.getElementById('cardGrid').appendChild(tip);
+      }
+    }else if(tip){
+      tip.remove();
+    }
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 4. 点赞数字变化 + 收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var count = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      count += liked ? 1 : -1;
+      btn.setAttribute('data-count', count);
+      btn.textContent = (liked ? '♥ ' : '♡ ') + count;
+      showToast(liked ? '已为这件跳跳羊单品点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入跳跳羊收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* 5. 复制链接分享提示 */
+  document.querySelectorAll('.link-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast(btn.getAttribute('data-toast') || '链接已复制');
+    });
+  });
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('分享链接已生成，可发送给朋友一起徒步');
+    });
+  }
+
+  /* 6. 会员入口弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalClose = document.getElementById('modalClose');
+  var modalConfirm = document.getElementById('modalConfirm');
+  var joinBtn = document.getElementById('joinBtn');
+  function openModal(){
+    if(!backdrop) return;
+    backdrop.classList.add('open');
+    if(modalClose) modalClose.focus();
+  }
+  function closeModal(){
+    if(backdrop) backdrop.classList.remove('open');
+  }
+  if(joinBtn) joinBtn.addEventListener('click', openModal);
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(modalConfirm) modalConfirm.addEventListener('click', function(){
+    closeModal();
+    showToast('已记录你的加入意向，跳跳羊社群将很快联系你');
+  });
+  if(backdrop) backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 7. 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(!backTop) return;
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  if(backTop){
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
